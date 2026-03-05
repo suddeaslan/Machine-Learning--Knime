@@ -40,8 +40,8 @@ Main steps:
 4️⃣ Machine Learning Modeling
 5️⃣ Model Evaluation
 
-🤖** Models Used
-**
+** Models Used**
+
 Four classification models were implemented:
 
 Decision Tree
