@@ -81,6 +81,8 @@ This shows that ensemble methods perform better for predicting patient no-shows.
 Patient attendance behavior is influenced by multiple factors, including waiting time, appointment history, and reminders. Machine learning models can help healthcare providers predict no-shows and improve scheduling efficiency.
 
 Authors
+
 Sude Aslan
 Güldeniz Güzelay
+
 University of Milano-Bicocca – Data Science
